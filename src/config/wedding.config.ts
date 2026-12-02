@@ -5,26 +5,26 @@ export const weddingConfig: WeddingConfig = {
   "bride": {
     "name": {
       "en": "Thinzar Swe Htet",
-      "my": ""
+      "my": "မသဉ္ဇာဆွေထက်"
     },
     "displayName": {
       "en": "Thinzar",
-      "my": ""
+      "my": "မသဉ္ဇာဆွေထက်"
     }
   },
   "groom": {
     "name": {
       "en": "Hein Soe",
-      "my": ""
+      "my": "မောင်ဟိန်းစိုး"
     },
     "displayName": {
       "en": "Hein",
-      "my": ""
+      "my": "မောင်ဟိန်းစိုး"
     }
   },
   "displayNames": {
     "en": "Thinzar & Hein",
-    "my": ""
+    "my": "မသဉ္ဇာဆွေထက် နှင့် မောင်ဟိန်းစိုး"
   },
   "initials": "T&H",
   "date": "2026-10-31",
@@ -41,7 +41,7 @@ export const weddingConfig: WeddingConfig = {
   },
   "invitation": {
     "en": "Request the honor of your presence",
-    "my": "ကျွန်ုပ်တို့၏ မင်္ဂလာပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် ရိုသေစွာ ဖိတ်ကြားအပ်ပါသည်။"
+    "my": "ကျွန်တော်/ကျွန်မတို့၏မင်္ဂလာပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် ရိုသေစွာ ဖိတ်ကြားအပ်ပါသည်။"
   },
   "hero": {
     "src": "/images/wedding/hero.webp",
@@ -237,7 +237,7 @@ export const weddingConfig: WeddingConfig = {
       },
       "description": {
         "en": "Join us as we exchange vows in the sun garden.",
-        "my": "ပန်းခြံထဲတွင် ကျွန်ုပ်တို့၏ မင်္ဂလာကတိသစ္စာပြုခြင်းကို အတူတကွ ချီးမြှင့်ပေးပါရန်။"
+        "my": "ပန်းခြံထဲတွင် ကျွန်တော်/ကျွန်မတို့၏ မင်္ဂလာကတိသစ္စာပြုခြင်းကို အတူတကွ ချီးမြှင့်ပေးပါရန်။"
       },
       "tone": "event2"
     },
@@ -253,7 +253,7 @@ export const weddingConfig: WeddingConfig = {
       },
       "description": {
         "en": "Enjoy unlimited alcohols, cocktails, appetizers, and conversations.",
-        "my": "အဖျော်ယမကာများနှင့် အစားအစာများ သုံးဆောင်ရင်း ရင်းနှီးပျော်ရွှင်စွာ စကားပြောကြရအောင်။"
+        "my": "အဖျော်ယမကာများနှင့် အစားအစာများ သုံးဆောင်ရင်း ရင်းနှီးပျော်ရွှင်စွာ စကားပြောရန်"
       },
       "tone": "event3"
     },
