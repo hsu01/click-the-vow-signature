@@ -1,0 +1,38 @@
+{
+  "name": "click-the-vow-signature",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A reusable, bilingual wedding invitation template for the Click the Vow Signature collection, featuring personalized wedding colors, wedding details, entourage, and gift registry.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "validate": "node scripts/validate.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "playwright test",
+    "build": "npm run validate && npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "customer:prepare": "node scripts/prepare-customer.mjs",
+    "test:customer-build": "node scripts/check-customer-build.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.487.0",
+    "motion": "12.23.24",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "4.7.0",
+    "esbuild": "^0.25.0",
+    "qrcode": "^1.5.4",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vite": "6.4.6"
+  }
+}

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Noto+Sans+Myanmar:wght@400;500;600&family=Noto+Serif+Myanmar:wght@400;500&display=swap');
+@import 'tailwindcss' source(none);
+@source '../**/*.{ts,tsx}';
+@layer base {
+  :root { font-family: 'Inter', sans-serif; font-size: 16px; --header-height: 112px; }
+  body { margin: 0; -webkit-font-smoothing: antialiased; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 20px); }
+  p { line-height: 1.8; }
+  button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  button { cursor: pointer; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--wedding-accent, #8b4545); outline-offset: 5px; }
+  img { max-width: 100%; }
+}
+.invitation { background: var(--wedding-background); color: var(--wedding-text); }
+.invitation h1, .invitation h2, .invitation h3 { overflow-wrap: anywhere; font-weight: 400; }
+.invitation p { overflow-wrap: anywhere; }
+.site-header { position: sticky; top: 0; z-index: 80; background: color-mix(in srgb, var(--wedding-background) 92%, transparent); backdrop-filter: blur(18px); border-bottom: 1px solid var(--wedding-border); }
+.demo-bar { padding: 9px 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 5px 30px; background: var(--wedding-primary); color: var(--wedding-button-text); font-size: 10px; line-height: 1.6; }
+.demo-bar > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px 14px; }
+.demo-bar > div:first-child > a { font-family: 'Playfair Display', serif; font-size: 13px; }
+.demo-bar > div:last-child a { text-decoration: underline; text-underline-offset: 3px; }
+.sample-pill { border: 1px solid #ffffff55; padding: 2px 7px; border-radius: 20px; font-size: 9px; }
+.top-navbar { max-width: 1280px; margin: auto; padding: 12px 24px; display: flex; align-items: center; justify-content: center; gap: 20px; }
+.nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+.nav-links a { display: inline-flex; align-items: center; min-height: 42px; padding: 9px 15px; border-radius: 30px; font-size: 11px; text-transform: uppercase; letter-spacing: .13em; transition: background .2s, color .2s; }
+.nav-links a[aria-current], .nav-links a:hover { background: var(--wedding-primary); color: var(--wedding-button-text); }
+.language-toggle { display: flex; gap: 7px; align-items: center; flex-shrink: 0; font-size: 11px; border-left: 1px solid var(--wedding-border); padding-left: 20px; }
+.language-toggle button { min-height: 42px; padding: 6px 4px; color: var(--wedding-muted-text); }
+.language-toggle button[aria-pressed='true'] { color: var(--wedding-text); text-decoration: underline; text-underline-offset: 6px; }
+.hero-section { height: calc(100svh - var(--header-height)); min-height: 620px; max-height: 1100px; }
+.hero-section > div:last-child { padding-top: 35px; padding-bottom: 105px; }
+.hero-names { margin: 0; }
+.action-button { background: var(--wedding-button); color: var(--wedding-button-text); min-height: 44px; }
+.gift-eyebrow { margin-bottom: 12px; font-size: 12px; text-transform: uppercase; letter-spacing: .18em; color: var(--wedding-muted-text); }
+.gift-method p { color: var(--wedding-secondary-text); }
+.copy-button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; min-height: 44px; font-size: 12px; border: 1px solid var(--wedding-border); border-radius: 30px; }
+.text-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; text-decoration: underline; text-underline-offset: 5px; }
+.attribution { text-align: center; background: var(--wedding-alternate); color: var(--wedding-muted-text); padding: 24px; font-size: 11px; }
+.attribution a { display: inline-block; padding: 8px; }
+.countdown-number { font-size: clamp(28px, 7vw, 60px); line-height: 1.35; }
+.countdown-label { font-size: clamp(9px, 1.8vw, 12px); letter-spacing: .06em; }
+.skip-link { position: fixed; left: 15px; top: 12px; z-index: 100; padding: 15px; transform: translateY(-150%); background: var(--wedding-background); color: var(--wedding-text); }
+.skip-link:focus { transform: translateY(0); }
+[lang='my'] { font-family: 'Noto Sans Myanmar', sans-serif; line-height: 2; }
+[lang='my'] h1, [lang='my'] h2, [lang='my'] h3, [lang='my'] .font-\[\'Bodoni_Moda\'\], [lang='my'] .font-\[\'Playfair_Display\'\], [lang='my'] .font-\[\'Cormorant_Garamond\'\] { font-family: 'Noto Serif Myanmar', Georgia, serif; line-height: 1.8; letter-spacing: 0; }
+[lang='my'] p, [lang='my'] button, [lang='my'] a { line-height: 2; letter-spacing: 0; }
+[lang='my'] .font-\[\'Inter\'\] { font-family: 'Noto Sans Myanmar', sans-serif; }
+[lang='my'] .top-navbar { gap: 12px; }
+[lang='my'] .nav-links a { font-size: 11px; padding-inline: 10px; }
+[lang='my'] .hero-names { line-height: 1.2; }
+[lang='my'] .hero-names span { line-height: 1.4; font-family: 'Bodoni Moda', 'Noto Serif Myanmar', serif; }
+[lang='my'] .hero-section { min-height: 790px; }
+[lang='my'] .hero-section h1 span { font-size: clamp(44px, 6vw, 84px); }
+@media(max-width: 767px) {
+  .demo-bar { padding-inline: 12px; font-size: 9px; gap: 6px; }
+  .demo-bar > div { gap: 5px 9px; }
+  .top-navbar { padding: 9px 12px; flex-direction: column-reverse; gap: 2px; }
+  .language-toggle { align-self: center; border-left: 0; padding-left: 0; }
+  .nav-links { width: 100%; gap: 2px; }
+  .nav-links a { font-size: 9px; padding: 7px 9px; letter-spacing: .08em; }
+  .hero-section { min-height: 620px; }
+  [lang='my'] .nav-links a { padding-inline: 7px; font-size: 10px; }
+  [lang='my'] .hero-section { min-height: 730px; }
+  [lang='my'] h2 { font-size: clamp(28px, 6vw, 40px); }
+}
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  [style*='opacity'] { opacity: 1 !important; }
+  [style*='transform'] { transform: none !important; }
+}
+
+[lang='my'] .timeline-event-heading { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+[lang='my'] .timeline-event-heading h3 { font-size: 25px; line-height: 1.8; }
+[lang='my'] .timeline-event-heading > p { font-size: 25px; line-height: 1.8; }

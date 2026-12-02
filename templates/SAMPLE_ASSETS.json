@@ -1,0 +1,32 @@
+[
+  {
+    "source": "src/imports/Hein_Soe___Thinzar-94.jpg",
+    "output": "public/images/wedding/hero.webp",
+    "sha256": "ccca66d5fe86f55c87adafbb7f4e9b22a4e9eb9901cd3a160dfdbf0b913ce8ab"
+  },
+  {
+    "source": "src/imports/casa-real-1.jpg",
+    "output": "public/images/wedding/couple.webp",
+    "sha256": "b2d501a8e05d1f88b7ce62364bee7b66240043c85fe0ca0849913862552919a8"
+  },
+  {
+    "source": "src/imports/Hein_Soe___Thinzar-150.jpg",
+    "output": "public/images/wedding/venue.webp",
+    "sha256": "6412dd2d3d6857eab05eafbacd88c4ed28ca7e48320d483ebeea7fe1680e7982"
+  },
+  {
+    "source": "src/imports/Hein_Soe___Thinzar-100.jpg",
+    "output": "public/images/wedding/registry.webp",
+    "sha256": "1a01eff2b5359458b953bddec9ebab23549c8781141e6689b84a2bad62e4992c"
+  },
+  {
+    "source": "src/imports/Hein_Soe___Thinzar-24.jpg",
+    "output": "public/images/wedding/closing.webp",
+    "sha256": "b6d59d71473601488b6895aebaab557bb9236b443c0ab8192df13b6848609929"
+  },
+  {
+    "source": "src/imports/Hein_Soe___Thinzar-94.jpg (social crop)",
+    "output": "public/og-image.jpg",
+    "sha256": "3e97059c029a51f51cc12ac6dea0ea079d5cf01aa9c3aedff97258114b372459"
+  }
+]
