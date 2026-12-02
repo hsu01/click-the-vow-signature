@@ -27,7 +27,7 @@ export const siteConfig: SiteConfig = {
     }
   },
   "demoCountdown": {
-    "enabled": false,
+    "enabled": true,
     "targetISO": "2027-10-31T16:00:00-07:00"
   }
 }
